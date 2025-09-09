@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking at ForgeX</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: rgb(2, 6, 77); /* Dark Blue background */
+        }
+        /* Custom scrollbar for a cleaner look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #e2e8f0;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #94a3b8;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #64748b;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <header class="relative bg-gradient-to-r from-blue-600 to-indigo-700 py-24 text-white">
+        <div class="absolute top-6 left-6 z-20">
+            <img src="assets/img/ForgeXnobackgroundLogo.png" alt="ForgeX Logo" class="h-12 w-auto">
+        </div>
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-5xl font-bold mb-4">Book Your Meeting Room</h1>
+            <p class="text-xl">Easily schedule your next meeting with us.</p>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-16">
+        <section class="bg-white rounded-xl shadow-lg p-8 md:p-12 mb-8">
+            <h2 class="text-4xl font-bold text-gray-900 mb-6">ForgeX Meeting Rooms</h2>
+            <p class="text-lg text-gray-700 mb-6">
+                Welcome to the booking page for ForgeX's professional meeting rooms. Our rooms are equipped with high-speed Wi-Fi, presentation screens, and comfortable seating. Please use the schedule below to find an available time slot.
+            </p>
+
+            <div class="w-full bg-gray-100 rounded-xl p-6 mb-6">
+                <h3 class="text-2xl font-semibold text-gray-900 mb-4">Available Time Slots</h3>
+                <p class="text-gray-700">ForgeX</p>
+                <p class="text-gray-700">Time Schedule:</p>
+                <ul class="list-disc list-inside text-gray-700 ml-4">
+                    <li>Monday - Friday: 9:00 AM - 4:00 PM</li>
+                    <li>Saturday: Closed</li>
+                    <li>Sunday: Closed</li>
+                </ul>
+                <div class="mt-6">
+                    <form action="#" method="POST" class="space-y-4">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700">Your Name</label>
+                            <input type="text" name="name" id="name" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500" placeholder="Enter your name">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700">Email Address</label>
+                            <input type="email" name="email" id="email" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500" placeholder="Enter your email">
+                        </div>
+                        <div>
+                            <label for="date" class="block text-sm font-medium text-gray-700">Date</label>
+                            <input type="date" name="date" id="date" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500">
+                        </div>
+                        <div>
+                            <label for="time" class="block text-sm font-medium text-gray-700">Time</label>
+                            <input type="time" name="time" id="time" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500">
+                        </div>
+                        <div>
+                            <button type="submit" class="w-full py-2 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2">Book Now</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4 text-center">
+            <div class="mb-4">
+                <a href="BR Bookings.html" class="text-white hover:underline mx-2">Home</a>
+                
+            </div>
+            <p>&copy; 2024 ForgeX. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>S
